@@ -1,26 +1,95 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* تفعيل نظام التبديل عبر الكلاس لـ Tailwind v4 */
+  --variant-dark: .dark &;
+
+  /* تعريف الألوان الأساسية */
+  --color-islamic-green: #00643d;
+  --color-gold-accent: #d4af37;
+  --color-gold-soft: #f9d978;
+
+  /* متغيرات الألوان اللي بتتغير بناءً على الثيم */
+  --color-main-bg: white;
+  --color-main-text: var(--color-slate-900);
+  --color-card-bg: white;
+  --color-card-border: var(--color-islamic-green);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* تحديث القيم في الوضع الليلي */
+.dark {
+  --color-main-bg: var(--color-slate-950);
+  --color-main-text: var(--color-slate-100);
+  --color-card-bg: var(--color-slate-900);
+  --color-card-border: var(--color-slate-800);
 }
 
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --font-cairo: "Cairo", sans-serif;
+  }
+
+  body {
+    background-color: var(--color-main-bg);
+    color: var(--color-main-text);
+    font-family: var(--font-cairo);
+    @apply transition-colors duration-500 ease-in-out antialiased;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  /* 1. البطاقات (Cards) */
+  .step-card {
+    background-color: var(--color-card-bg);
+    border-color: var(--color-card-border);
+    @apply relative overflow-hidden rounded-3xl border-2 transition-all duration-300 shadow-sm;
+    @apply dark:shadow-none;
+  }
+
+  /* 2. أزرار الاختبار (Quiz Options) */
+  .quiz-option-btn {
+    background-color: var(--color-card-bg);
+    border-color: var(--color-card-border);
+    color: var(--color-islamic-green);
+    @apply border-2 py-4 px-6 font-bold rounded-2xl transition-all duration-200 active:scale-95;
+    @apply hover:bg-islamic-green hover:text-white;
+    /* تعديل بسيط لليلي عشان التباين */
+    @apply dark:text-slate-200 dark:hover:bg-slate-800;
+  }
+
+  /* 3. لمسات الذهب */
+  .gold-highlight {
+    color: var(--color-gold-accent);
+    @apply dark:text-gold-soft font-bold transition-colors duration-300;
+  }
+
+  /* 4. الحاويات الإعلامية (Media) */
+  .media-container {
+    border-color: var(--color-card-border);
+    @apply rounded-2xl border-2 overflow-hidden transition-all duration-500 hover:scale-[1.01];
+  }
+
+  /* 5. النمط الإسلامي (Islamic Pattern) */
+  .islamic-pattern {
+    background-image: url("https://www.transparenttextures.com/patterns/arabesque-thin.png");
+    @apply absolute inset-0 pointer-events-none opacity-5;
+    @apply dark:opacity-[0.02] dark:invert transition-opacity duration-500;
+  }
+}
+
+/* 6. Scrollbar Customization */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-main-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, var(--color-islamic-green), var(--color-gold-accent));
+  @apply rounded-full;
+}
+
+/* حماية من الـ Layout Shift */
+* {
+  @apply border-transparent;
 }

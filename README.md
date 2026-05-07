@@ -34,3 +34,164 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+```
+wudu
+├─ AGENTS.md
+├─ CLAUDE.md
+├─ jsconfig.json
+├─ next.config.mjs
+├─ package-lock.json
+├─ package.json
+├─ postcss.config.mjs
+├─ public
+│  ├─ file.svg
+│  ├─ globe.svg
+│  ├─ next.svg
+│  ├─ vercel.svg
+│  └─ window.svg
+├─ README.md
+└─ src
+   └─ app
+      ├─ favicon.ico
+      ├─ globals.css
+      ├─ layout.js
+      └─ page.js
+
+```
+```
+wudu
+├─ AGENTS.md
+├─ CLAUDE.md
+├─ jsconfig.json
+├─ next.config.mjs
+├─ package-lock.json
+├─ package.json
+├─ postcss.config.mjs
+├─ public
+│  ├─ file.svg
+│  ├─ globe.svg
+│  ├─ next.svg
+│  ├─ vercel.svg
+│  └─ window.svg
+├─ README.md
+└─ src
+   ├─ app
+   │  ├─ favicon.ico
+   │  ├─ globals.css
+   │  ├─ layout.js
+   │  ├─ page.js
+   │  └─ page.js.bak
+   ├─ components
+   │  ├─ Footer.jsx
+   │  ├─ Navbar.jsx
+   │  ├─ StepCard.jsx
+   │  └─ ThemeToggle.jsx
+   └─ data
+      ├─ questions.js
+      └─ steps.js
+
+```
+```
+wudu
+├─ AGENTS.md
+├─ CLAUDE.md
+├─ jsconfig.json
+├─ next.config.mjs
+├─ package-lock.json
+├─ package.json
+├─ postcss.config.mjs
+├─ public
+│  ├─ assets
+│  │  ├─ image
+│  │  │  └─ step1.jpg
+│  │  └─ video
+│  │     ├─ wudu1.mp4
+│  │     ├─ wudu2.mp4
+│  │     ├─ wudu3.mp4
+│  │     ├─ wudu4.mp4
+│  │     ├─ wudu5.mp4
+│  │     ├─ wudu6.mp4
+│  │     ├─ wudu7.mp4
+│  │     └─ wudu8.mp4
+│  ├─ file.svg
+│  ├─ globe.svg
+│  ├─ next.svg
+│  ├─ vercel.svg
+│  └─ window.svg
+├─ README.md
+└─ src
+   ├─ app
+   │  ├─ abput
+   │  │  └─ page.jsx
+   │  ├─ favicon.ico
+   │  ├─ globals.css
+   │  ├─ layout.jsx
+   │  ├─ lesson
+   │  │  └─ page.jsx
+   │  ├─ page.js.bak
+   │  ├─ page.jsx
+   │  └─ quiz
+   │     └─ page.jsx
+   ├─ components
+   │  ├─ Footer.jsx
+   │  ├─ Navbar.jsx
+   │  ├─ StepCard.jsx
+   │  └─ ThemeToggle.jsx
+   └─ data
+      ├─ questions.js
+      └─ steps.js
+
+```
+```
+wudu
+├─ AGENTS.md
+├─ CLAUDE.md
+├─ jsconfig.json
+├─ next.config.mjs
+├─ package-lock.json
+├─ package.json
+├─ postcss.config.mjs
+├─ public
+│  ├─ assets
+│  │  ├─ image
+│  │  │  ├─ step1.jpg
+│  │  │  └─ water.png
+│  │  └─ video
+│  │     ├─ wudu1.mp4
+│  │     ├─ wudu2.mp4
+│  │     ├─ wudu3.mp4
+│  │     ├─ wudu4.mp4
+│  │     ├─ wudu5.mp4
+│  │     ├─ wudu6.mp4
+│  │     ├─ wudu7.mp4
+│  │     └─ wudu8.mp4
+│  ├─ file.svg
+│  ├─ globe.svg
+│  ├─ next.svg
+│  ├─ vercel.svg
+│  └─ window.svg
+├─ README.md
+└─ src
+   ├─ app
+   │  ├─ about
+   │  │  └─ page.jsx
+   │  ├─ favicon.ico
+   │  ├─ globals.css
+   │  ├─ layout.jsx
+   │  ├─ lesson
+   │  │  └─ page.jsx
+   │  ├─ page.js.bak
+   │  ├─ page.jsx
+   │  └─ quiz
+   │     └─ page.jsx
+   ├─ components
+   │  ├─ Footer.jsx
+   │  ├─ Navbar.jsx
+   │  ├─ StepCard.jsx
+   │  └─ ThemeToggle.jsx
+   └─ data
+      ├─ questions.js
+      └─ steps.js
+
+```
